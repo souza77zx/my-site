@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio Silva</title>
+  <style>
+    :root {
+      --bg: #0c0214;
+      --dark: #120b1b;
+      --purple: #7b2cbf;
+      --purple2: #9d4edd;
+      --text: #f3e8ff;
+      --accent: #c77dff;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at 20% 20%, #2b0e50 0%, var(--bg) 55%);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.55;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 24px;
+    }
+
+    header {
+      background: linear-gradient(135deg, rgba(121, 32, 183, 0.85), rgba(15, 9, 32, 0.95));
+      border: 1px solid var(--purple);
+      border-radius: 14px;
+      padding: 32px;
+      margin-bottom: 26px;
+      box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+    }
+
+    header h1 {
+      font-size: clamp(2rem, 4vw, 3.4rem);
+      letter-spacing: 1px;
+      color: #fff;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      color: #e4d8ff;
+      max-width: 720px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+      gap: 18px;
+      margin-top: 16px;
+    }
+
+    .card {
+      background: linear-gradient(145deg, var(--dark), #1a0f2d);
+      border: 1px solid #5f2e8a;
+      border-radius: 12px;
+      padding: 18px;
+      transition: transform .22s ease, border .22s ease, box-shadow .22s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      border-color: var(--accent);
+      box-shadow: 0 12px 28px rgba(137,68,206,0.42);
+    }
+
+    .card h2 {
+      margin-bottom: 12px;
+      color: #d7b9ff;
+    }
+
+    .card ul {
+      list-style: inside;
+      color: #d5c8ff;
+    }
+
+    footer {
+      margin-top: 34px;
+      text-align: center;
+      color: #d8ccff;
+      padding: 16px 0;
+      border-top: 1px solid #3a1f57;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Silva</h1>
+      <p>Bem-vindo ao meu portfólio. Aqui você encontra meus principais projetos, habilidades e formas de contato. Design escuro com roxo e preto, especialmente montado para um perfil tech criativo.</p>
+    </header>
+
+    <section>
+      <h2 style="color: #f6e6ff; margin-bottom: 12px;">Sobre Mim</h2>
+      <p>Sou o Silva, desenvolvedor(a) front-end com foco em experiência visual, animações suaves e interfaces acessíveis. Gosto de transformar ideias em páginas interativas e conteúdos profissionais.</p>
+    </section>
+
+    <section class="cards">
+      
+      <article class="card">
+        <h2>Projetos</h2>
+        <ul>
+          <li>Bot Discord estilo Sapphire/Loritta com sistema completo</li>
+          <li>Painel administrativo com controle avançado de permissões e segurança</li>
+          <li>Sistema de tickets interativo com gerenciamento de atendimento</li>
+          <li>Comandos slash modernos com proteção (devban e modo manutenção)</li>
+          <li>Sistema de economia personalizado com moedas e ranking</li>
+          <li>Sistema de sorteios avançado com múltiplos vencedores e automação</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>Habilidades</h2>
+        <ul>
+          <li>HTML5, CSS3, JavaScript</li>
+          <li>Responsive design mobile-first</li>
+          <li>Git e GitHub (versionamento)</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>Contato</h2>
+        <ul>
+          <li>Email: seuemail@email.com</li>
+          <li>LinkedIn: linkedin.com/in/seuuser</li>
+          <li>GitHub: github.com/seuuser</li>
+        </ul>
+      </article>
+
+    </section>
+
+    <footer>
+      © 2026 Silva - Portfólio pessoal
+    </footer>
+  </div>
+</body>
+</html>
